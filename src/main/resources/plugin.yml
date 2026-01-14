@@ -1,0 +1,30 @@
+name: drakenseDiscordBot
+version: 1.0.0
+main: org.pabloDrakense.drakenseDiscordBot.DrakenseDiscordBotPlugin
+api-version: '1.21'
+author: PabloRelojero
+description: Discord bot para el manager de Drakense
+
+softdepend:
+  - LuckPerms
+  - PlaceholderAPI
+
+commands:
+  pabloBroadcast:
+    description: Envia un mensaje con formato a todos los jugadores
+    usage: /<command> <mensaje>
+    permission: drakense.broadcast
+
+  autoRestart:
+    description: Activa o desactiva el reinicio automatico
+    usage: /<command> <true|false>
+    permission: drakense.autorestart
+
+permissions:
+  drakense.broadcast:
+    description: Permite usar el comando de broadcast
+    default: op
+
+  drakense.autorestart:
+    description: Permite gestionar el auto-restart
+    default: op

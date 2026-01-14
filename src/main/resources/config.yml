@@ -1,0 +1,205 @@
+discord:
+  token: ""
+
+  guild_id: 
+
+  results_channel_id: 
+
+  cheaterlist_channel_id: 
+
+  cheater_role_name: ""
+
+
+backend:
+  enabled: true
+  url: ""
+  api_key: ""
+  debug: true
+
+tags:
+  modalities:
+    CrystalPvP: ""
+    Sword: ""
+    MacePvP: ""
+    AxePvP: ""
+    NethPot: ""
+    DiamondPot: ""
+    MaceSpear: ""
+
+
+
+  permission_format: ""
+
+  remove_old_tags: true
+
+  notify_player: true
+
+  notify_message: |
+    
+    §8§m━━━━━━━━━━━━━━━━━━━━━━━━━━━
+    §6§l  TEST RESULTS
+    
+    §7Tester: §f%tester%
+    §7Modalidad: §e%modality%
+    §7Tier: §b%tier%
+    
+    §a§l✓ §aNuevo tag desbloqueado
+    §7Usa §f/tags §7para equiparlo
+    §8§m━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+
+
+roles:
+  #the name of the testers roles
+  testers:
+    - ""
+    - ""
+    - ""
+    - ""
+    - ""
+    - ""
+    - ""
+
+#the name of the mod roles 
+  moderators:
+    - ""
+    - ""
+    - ""
+    - ""
+#the name of the admin roles
+  admins:
+    - "│Manager"
+    - "│Admin"
+
+  tiers:
+    nethpot:
+      ht1: 
+      lt1: 
+      ht2: 
+      lt2: 
+      ht3: 
+      lt3: 
+      ht4: 
+      lt4: 
+      ht5: 
+      lt5: 
+
+    crystalpvp:
+      ht1: 
+      lt1: 
+      ht2: 
+      lt2: 
+      ht3: 
+      lt3: 
+      ht4: 
+      lt4: 
+      ht5: 
+      lt5: 
+
+    sword:
+      ht1: 
+      lt1: 
+      ht2: 
+      lt2: 
+      ht3: 
+      lt3: 
+      ht4: 
+      lt4: 
+      ht5: 
+      lt5: 
+
+    macepvp:
+      ht1: 
+      lt1: 
+      ht2: 
+      lt2: 
+      ht3: 
+      lt3: 
+      ht4: 
+      lt4: 
+      ht5: 
+      lt5: 
+
+
+
+  channels:
+    NethPot: 
+    Sword: 
+    CrystalPvP: 
+    DiamondPot: 
+
+  request_channel_id: 0
+
+  require_verified: true
+  verified_role: ""
+
+  tester_role: ""
+
+  auto_assign: true
+
+regions:
+  - SA
+  - EU
+  - AS
+  - NA
+
+tiers:
+  low_tier:
+    - LT5
+    - LT4
+    - LT3
+    - LT2
+    - LT1
+  high_tier:
+    - HT5
+    - HT4
+    - HT3
+    - HT2
+    - HT1
+
+
+banlist:
+  file: "banlist.json"
+
+  show_last: 10
+
+
+cheaterlist:
+  remove_all_roles: true
+
+
+  notify_message: "Has sido añadido a la cheaterlist de Drankense."
+
+
+messages:
+  prefix: "§8[§cDRK§8] §7"
+
+  results:
+    success: "§a✓ Resultados procesados correctamente"
+    error: "§c✗ Error al procesar resultados"
+    tag_assigned: "§a✓ Tag asignado: §e%tag%"
+    discord_sent: "§a✓ Resultados enviados a Discord"
+
+  cheaterlist:
+    added: "§c✗ Has sido añadido a la cheaterlist"
+    role_assigned: "§cRol de cheater asignado"
+
+  banlist:
+    added: "§c✗ Usuario añadido a la banlist"
+    empty: "§7No hay usuarios en la banlist"
+
+  permissions:
+    no_permission: "§c✗ No tienes permiso para usar este comando"
+
+
+debug:
+  enabled: false
+
+
+  log_tags: true
+
+
+  log_discord: true
+
+
+  log_luckperms: true
